@@ -1,0 +1,23 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="512" height="512" viewBox="0 0 512 512">
+  <!-- The wave on the original neutral black, no glow bleed. Same Homecoming
+       ramp as crescendo-wave-homecoming.svg, but the landing is tamed: the
+       cream tip (#f9f2d2) comes down to a peach (#dd9c85), so the coral ->
+       cream/white jump is gone and the last crest no longer flares. -->
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0" stop-color="#232330"/>
+      <stop offset="1" stop-color="#14141c"/>
+    </linearGradient>
+    <!-- Same quiet start; the loud end settles at peach instead of cream -->
+    <linearGradient id="ramp" gradientUnits="userSpaceOnUse" x1="126" y1="0" x2="386" y2="0">
+      <stop offset="0" stop-color="#60367b" stop-opacity="0.40"/>
+      <stop offset="0.40" stop-color="#793589" stop-opacity="0.75"/>
+      <stop offset="0.65" stop-color="#9e2b7d"/>
+      <stop offset="0.88" stop-color="#c26567"/>
+      <stop offset="1" stop-color="#dd9c85"/>
+    </linearGradient>
+  </defs>
+  <rect width="512" height="512" rx="112" fill="url(#bg)"/>
+  <path d="M126 256 Q152 228 178 256 Q204 316 230 256 Q256 152 282 256 Q308 416 334 256 Q360 32 386 256"
+        fill="none" stroke="url(#ramp)" stroke-width="32" stroke-linecap="round"/>
+</svg>

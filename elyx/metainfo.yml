@@ -1,0 +1,8 @@
+id: crescendo
+name: Crescendo
+description: "Expressive music player for exteraGram — synced lyrics, equalizer, karaoke, crossfade"
+author: "@dogzushi"
+version: "1.0"
+icon: crescendoplayer/0
+app_version: ">=12.10.1"
+sdk_version: ">=1.4.3.3"

@@ -1,0 +1,12 @@
+__pycache__/
+*.pyc
+*.pyo
+*.class
+*.dex
+.idea/
+.vscode/
+*.plugin
+*.elyx
+*.apk
+/tests/out/
+/elyx/assets/

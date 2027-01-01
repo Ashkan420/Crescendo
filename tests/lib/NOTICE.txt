@@ -1,0 +1,12 @@
+kxml2-2.3.0.jar - test-only, never shipped.
+
+Copied from this machine's Android SDK (tools/lib). kxml2 is distributed under an
+MIT-style licence (Copyright Stefan Haustein and others); the XmlPull API it bundles
+is public domain. It is here because android.jar carries only a stub
+org.xmlpull.v1.XmlPullParserFactory, and LyricsParser.parseTtml needs a real parser
+to be tested on a desktop JVM.
+sha256 f264dd9f79a1fde10ce5ecc53221eff24be4c9331c830b7d52f2f08a7b633de2
+
+json-20240303.jar (org.json, Apache License 2.0, https://github.com/stleary/JSON-java) - test-only,
+never shipped. Downloaded from Maven Central; sha1 0ebb88e8fb5122b7506d5cf1d69f1ccdb790d22a.
+It rides ahead of android.jar, whose org.json is a stub, for the one test that parses JSON.
